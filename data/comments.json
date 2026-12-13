@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-13 17:57 JST",
-  "cutoff": "2026-12-06",
-  "count": 92,
+  "updated_at": "2026-12-14 04:44 JST",
+  "cutoff": "2026-12-07",
+  "count": 94,
   "errors": [],
   "comments": [
     {
@@ -132,6 +132,28 @@
       "depth": null
     },
     {
+      "ship": "忠彦丸",
+      "date": "2026-12-13",
+      "platform": "web",
+      "text": "トラフグ船。トラフグが釣れました。 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す 神奈川県 横浜市 金沢漁港",
+      "fish": "トラフグ",
+      "catch": "",
+      "source_url": "https://www.chowari.jp/ship/00703/catch/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "忠彦丸",
+      "date": "2026-12-13",
+      "platform": "web",
+      "text": "ライトアジ船。アジが釣れました。 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す 神奈川県 横浜市 金沢漁港",
+      "fish": "アジ",
+      "catch": "",
+      "source_url": "https://www.chowari.jp/ship/00703/catch/",
+      "point": null,
+      "depth": null
+    },
+    {
       "ship": "中山丸",
       "date": "2026-12-13",
       "platform": "web",
@@ -157,7 +179,7 @@
       "ship": "中山丸",
       "date": "2026-12-13",
       "platform": "web",
-      "text": "1.0-2.3 kg　0-2 匹 潮色と流れ：澄み ゆるい 風向きと強さ：北東 弱い",
+      "text": "1.0-2.3 kg　0-2 匹 朝は捜索から開始しましたが割と早めに纏まったベイト反応に有りつけ型見ることが出来ました。 流し替えの度にポツーンとヒット！ 反応の割には地味なアタリ方で何とか我慢出来る程度でしたが、潮止まりと共にアタリも遠のき捜索！ ですが、潮止まり以降はベイト反応には困らずとも中々型見れず、後半の上げ潮に期待して延長しましたが食い出し無く時間となってしまい厳しい1日となってしまいました。 サワラ船は19日まで！ 次回また出船出来ましたら、どうぞお付き合い下さい！ よろしくお願いします！",
       "fish": "サワラ",
       "catch": "",
       "source_url": "https://www.nakayamamaru.com/category/Choka/",
@@ -286,6 +308,39 @@
       "depth": null
     },
     {
+      "ship": "船宿いわた",
+      "date": "2026-12-13",
+      "platform": "web",
+      "text": "0～3匹（0.50～1.00kg）が釣れました！ 船宿いわたでよく釣れるのはどんな魚ですか？",
+      "fish": "カワハギ",
+      "catch": "0〜3",
+      "source_url": "https://www.chowari.jp/ship/01322/catch/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "釣り船鶴",
+      "date": "2026-12-13",
+      "platform": "web",
+      "text": "今日も出船出来ました。 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す 東京都 大田区 海老取川",
+      "fish": "マゴチ",
+      "catch": "0〜9",
+      "source_url": "https://www.chowari.jp/ship/01678/catch/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "釣り船鶴",
+      "date": "2026-12-13",
+      "platform": "web",
+      "text": "0～9匹（35～55cm）、 釣り船鶴でよく釣れるのはどんな魚ですか？",
+      "fish": "マダコ",
+      "catch": "0〜9",
+      "source_url": "https://www.chowari.jp/ship/01678/catch/",
+      "point": null,
+      "depth": null
+    },
+    {
       "ship": "林遊船",
       "date": "2026-12-13",
       "platform": "web",
@@ -366,18 +421,7 @@
       "ship": "忠彦丸",
       "date": "2026-12-12",
       "platform": "web",
-      "text": "天秤タチウオ船。太刀魚が釣れました。 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す 神奈川県 横浜市 金沢漁港",
-      "fish": "タチウオ",
-      "catch": "",
-      "source_url": "https://www.chowari.jp/ship/00703/catch/",
-      "point": null,
-      "depth": null
-    },
-    {
-      "ship": "忠彦丸",
-      "date": "2026-12-12",
-      "platform": "web",
-      "text": "マダコ船。マダコが釣れました。 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す この条件では釣果がありませんでした 他の条件に変更してみてください",
+      "text": "忠彦丸でよく釣れるのはどんな魚ですか？",
       "fish": "マダコ",
       "catch": "",
       "source_url": "https://www.chowari.jp/ship/00703/catch/",
@@ -556,6 +600,17 @@
       "depth": null
     },
     {
+      "ship": "岩田屋（浦安）",
+      "date": "2026-12-12",
+      "platform": "web",
+      "text": "船宿 岩田屋 本店でよく釣れるのはどんな魚ですか？",
+      "fish": "タチウオ",
+      "catch": "",
+      "source_url": "https://www.chowari.jp/ship/00847/catch/",
+      "point": null,
+      "depth": null
+    },
+    {
       "ship": "えさ政（羽田）",
       "date": "2026-12-12",
       "platform": "web",
@@ -618,6 +673,17 @@
       "fish": "カワハギ",
       "catch": "0〜5",
       "source_url": "https://www.chowari.jp/ship/01322/catch/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "釣り船鶴",
+      "date": "2026-12-12",
+      "platform": "web",
+      "text": "ヒラメなどが釣れました。 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す 東京都 大田区 海老取川",
+      "fish": "マゴチ",
+      "catch": "",
+      "source_url": "https://www.chowari.jp/ship/01678/catch/",
       "point": null,
       "depth": null
     },
@@ -810,17 +876,6 @@
       "platform": "web",
       "text": "0.50～1.20kg 冬タコ行って来ました！前回仕立船で出船し、転々と拾い釣りだったので今日もそのイメージで向かうとひと流し目から型見れ5打数2安打と幸先のいい滑り出し！その後も転々と移動しながら拾い釣りでしたが、いいポイントに入ると4人同時ヒットも！おでこの方も1名出てしまいましたが全員ノリはあり貸竿チャレンジで複数杯ゲット出来た方も！ 今日は船全体で上がった数と同数ほどのバラシもありました。トップ4杯2番手3杯も数名いらっしゃいました。 次回、13日出船です。過度な期待は持たず型を見るのを目標に！でよろしくお願いいたします。 また、ポイントはガリガリの根周り主体です。エギ、重り、スナップ",
       "fish": "マダコ",
-      "catch": "0〜4",
-      "source_url": "https://www.chowari.jp/ship/01322/catch/",
-      "point": null,
-      "depth": null
-    },
-    {
-      "ship": "船宿いわた",
-      "date": "2026-12-11",
-      "platform": "web",
-      "text": "0～4匹（0.50～1.20kg）が釣れました！ 船宿いわたでよく釣れるのはどんな魚ですか？",
-      "fish": "カワハギ",
       "catch": "0〜4",
       "source_url": "https://www.chowari.jp/ship/01322/catch/",
       "point": null,
@@ -1028,39 +1083,6 @@
       "fish": "カワハギ",
       "catch": "",
       "source_url": "https://www.esamasa.com/category/Choka/",
-      "point": null,
-      "depth": null
-    },
-    {
-      "ship": "中山丸",
-      "date": "2026-12-06",
-      "platform": "web",
-      "text": "80-107 cm　1-10 本 南西強風で12時30分撤収・・・ ★明日はルアーサワラ船に確定！ 今日は雨だけど凪のつもりで出船。 朝方はベタ凪で細切れながら反応も点在で拾い釣りの展開！ 中盤からの上げ潮好転を待ってようやく好気配となってきた矢先に予想外の南西強風となってしまい海上は大シケに・・・",
-      "fish": "サワラ",
-      "catch": "",
-      "source_url": "https://www.nakayamamaru.com/category/Choka/",
-      "point": null,
-      "depth": null
-    },
-    {
-      "ship": "えさ政（羽田）",
-      "date": "2026-12-06",
-      "platform": "web",
-      "text": "大勢のお客様にお越しいただき2隻であって来ました！ 場所に着いても、凪模様でしたが昼前には強風とウネリが入り、釣り辛い状況に！ 移動の繰り返しで数を伸ばす方は小さい当たりをしっかり掛けてました。 ３１.５センチの大型も釣れました。 海が悪く、早上がりになりました。",
-      "fish": "カワハギ",
-      "catch": "",
-      "source_url": "https://www.esamasa.com/category/Choka/",
-      "point": null,
-      "depth": null
-    },
-    {
-      "ship": "船宿いわた",
-      "date": "2026-12-06",
-      "platform": "web",
-      "text": "LTアジ船で出船しました。開始からポツポツとあり小ぶり〜中型までダブル多数で絶好調でした。風が届く前に南下し、型だけのポイントもありましたが後半入ったポイントで再びポツポツとゲット中型主体でした。10時頃から風が届いてしまい上手の風速も20mに届いてしまったので12時30分早上がりとなりました。ほとんどの方がレンタルでしたがお土産分は取れたかと思います… 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す 東京都 品川区 鮫洲勝島運河",
-      "fish": "アジ",
-      "catch": "",
-      "source_url": "https://www.chowari.jp/ship/01322/catch/",
       "point": null,
       "depth": null
     }
