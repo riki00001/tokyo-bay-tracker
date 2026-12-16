@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16 18:23 JST",
-  "cutoff": "2026-12-09",
-  "count": 92,
+  "updated_at": "2026-12-17 00:49 JST",
+  "cutoff": "2026-12-10",
+  "count": 90,
   "errors": [],
   "comments": [
     {
@@ -170,6 +170,17 @@
       "platform": "web",
       "text": "【午前シーバス】乗合船 午前ボート船（AM7:00出船） シーバス船（キャスティング・ジギング） クロダイ船（チニング） 午後ボート船（PM12:30出船） シーバス船（キャスティング・ジギング）",
       "fish": "アジ",
+      "catch": "29〜80",
+      "source_url": "https://www.chowari.jp/ship/00880/catch/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "林遊船",
+      "date": "2026-12-16",
+      "platform": "web",
+      "text": "29～80匹（15～24cm）、 0～3匹（55～75cm）が釣れました！ 林遊船でよく釣れるのはどんな魚ですか？",
+      "fish": "マダコ",
       "catch": "29〜80",
       "source_url": "https://www.chowari.jp/ship/00880/catch/",
       "point": null,
@@ -358,17 +369,6 @@
       "platform": "web",
       "text": "【午前シーバス】乗合船 【午後シーバス】乗合船 午前ボート船（AM7:00出船） シーバス船（キャスティング・ジギング） クロダイ船（チニング） 午後ボート船（PM12:30出船）",
       "fish": "アジ",
-      "catch": "2〜2",
-      "source_url": "https://www.chowari.jp/ship/00880/catch/",
-      "point": null,
-      "depth": null
-    },
-    {
-      "ship": "林遊船",
-      "date": "2026-12-15",
-      "platform": "web",
-      "text": "2～2匹（50～70cm）、 2～3匹（60～82cm）が釣れました！ 林遊船でよく釣れるのはどんな魚ですか？",
-      "fish": "マダコ",
       "catch": "2〜2",
       "source_url": "https://www.chowari.jp/ship/00880/catch/",
       "point": null,
@@ -1057,28 +1057,6 @@
       "fish": "カワハギ",
       "catch": "",
       "source_url": "https://www.esamasa.com/category/Choka/",
-      "point": null,
-      "depth": null
-    },
-    {
-      "ship": "弁天屋",
-      "date": "2026-12-09",
-      "platform": "web",
-      "text": "0.70～2.00kg タチウオは深場を狙いアタリは少なめでしたが、後半のアジは波の穏やかなポイントでおかず分は確保できました。 竹岡～久里浜間の浅～深場を探索しました。型出しても続かず苦戦しました。 波高く、移動繰り返すも、どのポイントもアタリが続かず。 今日は常連様3名＋上乗り1名で出船しました。型も良くアタリも良かったのですが、釣った数よりバラした数が多く、船長ご機嫌ナナメです（笑）バラした直後、竿をシャクるフリをする方、目を逸らす方、遠くを見つめる方、全員釣れたからいい けど・・・またのチャレンジお待ちしております・・・。",
-      "fish": "マダイ",
-      "catch": "0〜3",
-      "source_url": "https://www.chowari.jp/ship/00300/catch/",
-      "point": null,
-      "depth": null
-    },
-    {
-      "ship": "中山丸",
-      "date": "2026-12-09",
-      "platform": "web",
-      "text": "80-108 cm　0-12 本 ★明日は悪天候の為、全船中止です・・・ 朝から予報通りの冷たい雨に北風が少し強め。 海もハンパに悪く朝から反応出ていても生エサでお腹一杯か！？マグレでアタリが出る位と渋々・・・ 諦めて別群れを探索、やはりベイトに紛れてバラバラになった反応は見受けられますが中々落ち着いてジックリ狙える状況では無く型を見る程度の繰り返しとなってしまいました。 まだまだ湾奥方面から抜けた訳では無いと予想していますので水温低下と共に一気に出てきてくれると期待しています！",
-      "fish": "タチウオ",
-      "catch": "",
-      "source_url": "https://www.nakayamamaru.com/category/Choka/",
       "point": null,
       "depth": null
     }
