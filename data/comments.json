@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 10:40 JST",
+  "updated_at": "2026-12-17 20:27 JST",
   "cutoff": "2026-12-10",
   "count": 92,
   "errors": [],
@@ -56,6 +56,61 @@
       "fish": "アジ",
       "catch": "",
       "source_url": "https://www.tsurikou.com/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "吉久（浦安）",
+      "date": "2026-12-17",
+      "platform": "web",
+      "text": "今日はタチウオ船はお休みでした。 明日は出船しますのでご予約お待ちしております！",
+      "fish": "タチウオ",
+      "catch": "",
+      "source_url": "https://www.yoshikyu.com/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "吉久（浦安）",
+      "date": "2026-12-17",
+      "platform": "web",
+      "text": "ありがとうございます！ 今日も朝から餌の反応は広範囲にありましたがなかなか当たりが出ず、、、 海面バラシもありましたが船には入りませんでした、、、 ２３日（水）までで今季は終了予定になります。。 明日も出船しますのでご予約お待ちしております！　　まだ予約余裕ございますのでお越しになれる方はこれからのご予約お待ちしております！ ぎょさんホームページの新システムからのご予約お待ちしてます。",
+      "fish": "サワラ",
+      "catch": "",
+      "source_url": "https://www.yoshikyu.com/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "吉久（浦安）",
+      "date": "2026-12-17",
+      "platform": "web",
+      "text": "今日は出船できました。 暴風雨で極寒のなか頑張っていただき、皆さんゲットできました！ 朝から小トラメインにポツリポツリと釣れてポンポコリンと連発シーンもありました！ ほとんどの方が複数匹ゲットできました。 次回は２０日（日）です。 ２４日（木）からは毎日出船予定です。。",
+      "fish": "トラフグ",
+      "catch": "",
+      "source_url": "https://www.yoshikyu.com/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "林遊船",
+      "date": "2026-12-17",
+      "platform": "web",
+      "text": "【午前シーバス】乗合船 午前ボート船（AM7:00出船） シーバス船（キャスティング・ジギング） クロダイ船（チニング） 午後ボート船（PM12:30出船） シーバス船（キャスティング・ジギング）",
+      "fish": "アジ",
+      "catch": "0〜10",
+      "source_url": "https://www.chowari.jp/ship/00880/catch/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "林遊船",
+      "date": "2026-12-17",
+      "platform": "web",
+      "text": "0～10匹（65～87cm）、 30～72匹（15～25cm）が釣れました！ 林遊船でよく釣れるのはどんな魚ですか？",
+      "fish": "マダコ",
+      "catch": "0〜10",
+      "source_url": "https://www.chowari.jp/ship/00880/catch/",
       "point": null,
       "depth": null
     },
@@ -253,13 +308,13 @@
       "depth": null
     },
     {
-      "ship": "林遊船",
+      "ship": "船宿いわた",
       "date": "2026-12-16",
       "platform": "web",
-      "text": "【午前シーバス】乗合船 午前ボート船（AM7:00出船） シーバス船（キャスティング・ジギング） クロダイ船（チニング） 午後ボート船（PM12:30出船） シーバス船（キャスティング・ジギング）",
-      "fish": "アジ",
-      "catch": "29〜80",
-      "source_url": "https://www.chowari.jp/ship/00880/catch/",
+      "text": "6～42匹（17～28cm）が釣れました！ 船宿いわたでよく釣れるのはどんな魚ですか？",
+      "fish": "カワハギ",
+      "catch": "6〜42",
+      "source_url": "https://www.chowari.jp/ship/01322/catch/",
       "point": null,
       "depth": null
     },
@@ -267,8 +322,8 @@
       "ship": "林遊船",
       "date": "2026-12-16",
       "platform": "web",
-      "text": "29～80匹（15～24cm）、 0～3匹（55～75cm）が釣れました！ 林遊船でよく釣れるのはどんな魚ですか？",
-      "fish": "マダコ",
+      "text": "【午前シーバス】乗合船 午前ボート船（AM7:00出船） シーバス船（キャスティング・ジギング） クロダイ船（チニング） 午後ボート船（PM12:30出船） シーバス船（キャスティング・ジギング）",
+      "fish": "アジ",
       "catch": "29〜80",
       "source_url": "https://www.chowari.jp/ship/00880/catch/",
       "point": null,
@@ -291,6 +346,17 @@
       "platform": "web",
       "text": "ショートアジ船、今日も数は難しかったです。 ですがサイズはギガアジばかりでしたね！ 難しいながらも間が空きながらポチーンって感じでした！本当に何匹か釣れればお土産サイズで平均４０cmぐらいです(笑) 今日は外道も多めにクロダイとマダイがつれましたね！また明日も出るので宜しくお願いします！日に日に寒さも厳しくなってます！しっかり準備して来て下さい！今日も１日ありがとうございました！ 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示",
       "fish": "アジ",
+      "catch": "2〜25",
+      "source_url": "https://www.chowari.jp/ship/00845/catch/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "教至丸",
+      "date": "2026-12-16",
+      "platform": "web",
+      "text": "2～25匹（35～49cm）、 合計6匹が釣れました！ 教至丸でよく釣れるのはどんな魚ですか？",
+      "fish": "サバ",
       "catch": "2〜25",
       "source_url": "https://www.chowari.jp/ship/00845/catch/",
       "point": null,
@@ -695,17 +761,6 @@
       "depth": null
     },
     {
-      "ship": "船宿いわた",
-      "date": "2026-12-13",
-      "platform": "web",
-      "text": "0～3匹（0.50～1.00kg）が釣れました！ 船宿いわたでよく釣れるのはどんな魚ですか？",
-      "fish": "カワハギ",
-      "catch": "0〜3",
-      "source_url": "https://www.chowari.jp/ship/01322/catch/",
-      "point": null,
-      "depth": null
-    },
-    {
       "ship": "釣り船鶴",
       "date": "2026-12-13",
       "platform": "web",
@@ -753,17 +808,6 @@
           139.726
         ]
       },
-      "depth": null
-    },
-    {
-      "ship": "教至丸",
-      "date": "2026-12-13",
-      "platform": "web",
-      "text": "教至丸でよく釣れるのはどんな魚ですか？",
-      "fish": "サバ",
-      "catch": "",
-      "source_url": "https://www.chowari.jp/ship/00845/catch/",
-      "point": null,
       "depth": null
     },
     {
@@ -835,39 +879,6 @@
       "fish": "アジ",
       "catch": "",
       "source_url": "https://www.team-yoshinoya.com/tsuri/diary/",
-      "point": null,
-      "depth": null
-    },
-    {
-      "ship": "吉久（浦安）",
-      "date": "2026-12-12",
-      "platform": "web",
-      "text": "トラフグ船”　　スポットで出船します！！ １７日（木）・２０日（日）・２４日（木）・２５日（金）・３０日（水） 湾内のトラフグが多く見受けられるので期待してみましょう！！ ご予約お待ちしてます。",
-      "fish": "トラフグ",
-      "catch": "",
-      "source_url": "https://www.yoshikyu.com/",
-      "point": null,
-      "depth": null
-    },
-    {
-      "ship": "吉久（浦安）",
-      "date": "2026-12-12",
-      "platform": "web",
-      "text": "湾奥良型肉厚タチウオ！”” 今日も湾奥肉厚タチウオ求めて行ってきました。 朝から反応見れてすぐに型見れました。 その後も反応は点在していてテクニカルな感じでしたが。。 時合でポンポンっと釣れたり、、良い時間帯は連発も多くあったりでしたね！ 釣り方にハマれるとって感じで、、",
-      "fish": "タチウオ",
-      "catch": "７〜１４",
-      "source_url": "https://www.yoshikyu.com/",
-      "point": null,
-      "depth": null
-    },
-    {
-      "ship": "吉久（浦安）",
-      "date": "2026-12-12",
-      "platform": "web",
-      "text": "ありがとうございます！ 今日も朝一から広範囲に反応あるものの なかなか当たりが出ないスタート。 最近の傾向から早めに見切りをつけてどんどん移動しましたが、当たり出ず。。 今日はあちこち走りまくってしまいました、、 たまにポツン程度で盛り上がらずでした。",
-      "fish": "サワラ",
-      "catch": "",
-      "source_url": "https://www.yoshikyu.com/",
       "point": null,
       "depth": null
     },
@@ -1040,17 +1051,6 @@
       "fish": "マダコ",
       "catch": "0〜4",
       "source_url": "https://www.chowari.jp/ship/01322/catch/",
-      "point": null,
-      "depth": null
-    },
-    {
-      "ship": "林遊船",
-      "date": "2026-12-11",
-      "platform": "web",
-      "text": "【午前シーバス】乗合船 午前ボート船（AM7:00出船） シーバス船（キャスティング・ジギング） クロダイ船（チニング） 午後ボート船（PM12:30出船） シーバス船（キャスティング・ジギング）",
-      "fish": "アジ",
-      "catch": "0〜2",
-      "source_url": "https://www.chowari.jp/ship/00880/catch/",
       "point": null,
       "depth": null
     },
