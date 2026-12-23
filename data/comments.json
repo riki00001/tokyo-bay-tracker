@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-23 09:56 JST",
+  "updated_at": "2026-12-23 20:59 JST",
   "cutoff": "2026-12-16",
-  "count": 85,
+  "count": 87,
   "errors": [],
   "comments": [
     {
@@ -34,6 +34,149 @@
       "fish": "サバ",
       "catch": "",
       "source_url": "https://www.tadahikomaru.jp/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "一之瀬丸",
+      "date": "2026-12-23",
+      "platform": "web",
+      "text": "0.3-1.2ｋｇ　1-5 匹 湾奥ポイントで好調！！ キロオーバもいくつかでました！！",
+      "fish": "トラフグ",
+      "catch": "",
+      "source_url": "https://www.ichinosemaru.net/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "一之瀬丸",
+      "date": "2026-12-23",
+      "platform": "web",
+      "text": "65-133 cm　9-35 本",
+      "fish": "タチウオ",
+      "catch": "",
+      "source_url": "https://www.ichinosemaru.net/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "一之瀬丸",
+      "date": "2026-12-23",
+      "platform": "web",
+      "text": "17-26 cm　9-45 匹 あたり良く数伸びました！！",
+      "fish": "アジ",
+      "catch": "",
+      "source_url": "https://www.ichinosemaru.net/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "一之瀬丸",
+      "date": "2026-12-23",
+      "platform": "web",
+      "text": "17-27 cm　3-9 枚",
+      "fish": "カワハギ",
+      "catch": "",
+      "source_url": "https://www.ichinosemaru.net/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "一之瀬丸",
+      "date": "2026-12-23",
+      "platform": "web",
+      "text": "500-1500 g　0-2 匹",
+      "fish": "イカ",
+      "catch": "",
+      "source_url": "https://www.ichinosemaru.net/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "忠彦丸",
+      "date": "2026-12-23",
+      "platform": "web",
+      "text": "フグ船。ショウサイフグ、トラフグが釣れました。 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す 神奈川県 横浜市 金沢漁港",
+      "fish": "トラフグ",
+      "catch": "",
+      "source_url": "https://www.chowari.jp/ship/00703/catch/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "忠彦丸",
+      "date": "2026-12-23",
+      "platform": "web",
+      "text": "半日アジ船。アジが釣れました。 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す 神奈川県 横浜市 金沢漁港",
+      "fish": "アジ",
+      "catch": "",
+      "source_url": "https://www.chowari.jp/ship/00703/catch/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "中山丸",
+      "date": "2026-12-23",
+      "platform": "web",
+      "text": "80-108 cm　1-22 本 80-108 cm　5-16 本 ★明日はタチウオ船、ショートLTアジ船に確定です！27、28日スポットトラフグ船、両日共に確定です・・・ 朝から反応はチョコチョコと確認できスタートからポツン・ポツンと出足はマズマズ！ 地味ながらもこんな感じで拾っていければと思っていましたが反応に動きがあり入れ替え多く中々連発に持ち込めず・・・ 中盤の潮止まりでは渋々となってしまいましたが後半の上げ潮で一時反応覚醒！巻き返しを期待しましたが終盤は再び難しい感じとなってしまい欲言えばもう声！",
+      "fish": "タチウオ",
+      "catch": "",
+      "source_url": "https://www.nakayamamaru.com/category/Choka/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "中山丸",
+      "date": "2026-12-23",
+      "platform": "web",
+      "text": "17-28 cm　69- 本日は手慣れさん揃いで出船でした。 中・良型揃いでポツポツ・ポツポツ、ハイレベルな内容となりました。 明日も出船確定しております！ 潮色と流れ：澄み ゆるい 風向きと強さ：北東 弱い",
+      "fish": "アジ",
+      "catch": "",
+      "source_url": "https://www.nakayamamaru.com/category/Choka/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "深川吉野屋",
+      "date": "2026-12-23",
+      "platform": "web",
+      "text": "タチウオは徐々にアタリが増えていき！ 天気　くもり　水温１３.８℃　うす濁り 竿頭　江東区　小浜 健司さん 今日も湾奥の浅場のポイントを狙いました。朝イチは底付きの反応が点在しており、ポツリとＨＩＴ。何かの拍子で ２・３人同時にアタリが出せたり と、昨日よりはちょっといい感じ！じっくりと構え、",
+      "fish": "タチウオ",
+      "catch": "１〜２６",
+      "source_url": "https://www.team-yoshinoya.com/tsuri/diary/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "吉久（浦安）",
+      "date": "2026-12-23",
+      "platform": "web",
+      "text": "今日も湾奥の良型肉厚タチウオ求めて行ってきました～ 朝一から反応はあるものの、、中々手強いタチウオでした。。 アタリだけで針掛かりしなかったり、、途中バラシも有ったりで、、 それでもタイミングで連発もあったりで。。 いい流しも有って何人か同期巻きなんかもあったり、、シーンもあったり。。 潮の変わり目には反応モリモリでポンポンっと釣れたシーンも。。",
+      "fish": "タチウオ",
+      "catch": "３〜１５",
+      "source_url": "https://www.yoshikyu.com/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "吉久（浦安）",
+      "date": "2026-12-23",
+      "platform": "web",
+      "text": "ありがとうございます！ 開始早々に１，７ｋｇ飛び出し好発進！ その後もすぐにキロオーバー出ましたが、、 その後は大きく移動したりしましたがタイミング合わなかったりで。。 オデコは１名様で海面バラシに泣きました。 明日も出船しますのでご予約お待ちしております！　　まだ予約が、、",
+      "fish": "マダコ",
+      "catch": "",
+      "source_url": "https://www.yoshikyu.com/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "吉久（浦安）",
+      "date": "2026-12-23",
+      "platform": "web",
+      "text": "今期は終了です。。また春先から。。 ありがとうございます！ 今日も朝から中々厳しい展開でした。 エサはあるけどのいつものパターン、、、 ぽんぽんっと連発シーンもありましたが、 寒い中最後までお疲れ様でした。",
+      "fish": "サワラ",
+      "catch": "",
+      "source_url": "https://www.yoshikyu.com/",
       "point": null,
       "depth": null
     },
@@ -76,17 +219,6 @@
       "platform": "web",
       "text": "17-28 cm　6-13 枚",
       "fish": "カワハギ",
-      "catch": "",
-      "source_url": "https://www.ichinosemaru.net/",
-      "point": null,
-      "depth": null
-    },
-    {
-      "ship": "一之瀬丸",
-      "date": "2026-12-22",
-      "platform": "web",
-      "text": "65-126 cm　3-36 本 打率次第でいい感じでした！！",
-      "fish": "タチウオ",
       "catch": "",
       "source_url": "https://www.ichinosemaru.net/",
       "point": null,
@@ -154,6 +286,17 @@
       "depth": null
     },
     {
+      "ship": "荒川屋",
+      "date": "2026-12-22",
+      "platform": "web",
+      "text": "1～3匹（0.30～2.40kg）が釣れました！ 荒川屋でよく釣れるのはどんな魚ですか？",
+      "fish": "タチウオ",
+      "catch": "1〜3",
+      "source_url": "https://www.chowari.jp/ship/00007/catch/",
+      "point": null,
+      "depth": null
+    },
+    {
       "ship": "つり幸（川崎）",
       "date": "2026-12-22",
       "platform": "web",
@@ -194,6 +337,17 @@
       "fish": "カワハギ",
       "catch": "",
       "source_url": "https://www.esamasa.com/category/Choka/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "えさ政（羽田）",
+      "date": "2026-12-22",
+      "platform": "web",
+      "text": "0～10匹（16～27cm）が釣れました！ えさ政釣船店でよく釣れるのはどんな魚ですか？",
+      "fish": "カサゴ",
+      "catch": "0〜10",
+      "source_url": "https://www.chowari.jp/ship/00322/catch/",
       "point": null,
       "depth": null
     },
@@ -242,33 +396,11 @@
       "depth": null
     },
     {
-      "ship": "弁天屋",
-      "date": "2026-12-20",
-      "platform": "web",
-      "text": "1～5匹（16～26cm）、 0～1匹（1.20kg）、 0～12匹（17～28cm）が釣れました！ 弁天屋でよく釣れるのはどんな魚ですか？",
-      "fish": "マダイ",
-      "catch": "1〜5",
-      "source_url": "https://www.chowari.jp/ship/00300/catch/",
-      "point": null,
-      "depth": null
-    },
-    {
       "ship": "荒川屋",
       "date": "2026-12-20",
       "platform": "web",
       "text": "本日は強風・極寒・雨という厳しいコンディションでの釣行となりました。仕掛けを動かさない工夫と赤タン・青イソメを小さく真っすぐ付ける基本のエサ付けを徹底したことで、悪天候を吹き飛ばす圧巻の釣果となりました。風裏での好スタートから爆裂ポイントでのク－ラ－満タンまで、皆様終始楽しそうに釣りを満喫されていました!以上和田船長のコメントでした。 本日は午前船のみの出船と致しました。予報が悪い中釣行していただき感謝です。厳しい状況下でも皆さん頑張って頂きました。アジは釣れてくれたようでホットしております。何卒風邪など引かないようご自愛くださいませ。 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表",
       "fish": "アジ",
-      "catch": "15〜57",
-      "source_url": "https://www.chowari.jp/ship/00007/catch/",
-      "point": null,
-      "depth": null
-    },
-    {
-      "ship": "荒川屋",
-      "date": "2026-12-20",
-      "platform": "web",
-      "text": "15～57匹（20～28cm）が釣れました！ 荒川屋でよく釣れるのはどんな魚ですか？",
-      "fish": "タチウオ",
       "catch": "15〜57",
       "source_url": "https://www.chowari.jp/ship/00007/catch/",
       "point": null,
@@ -297,17 +429,6 @@
       "depth": null
     },
     {
-      "ship": "えさ政（羽田）",
-      "date": "2026-12-20",
-      "platform": "web",
-      "text": "0～2匹（0.40～1.60kg）が釣れました！ えさ政釣船店でよく釣れるのはどんな魚ですか？",
-      "fish": "カサゴ",
-      "catch": "0〜2",
-      "source_url": "https://www.chowari.jp/ship/00322/catch/",
-      "point": null,
-      "depth": null
-    },
-    {
       "ship": "教至丸",
       "date": "2026-12-20",
       "platform": "web",
@@ -332,39 +453,6 @@
       "fish": "サバ",
       "catch": "1〜40",
       "source_url": "https://www.chowari.jp/ship/00845/catch/",
-      "point": null,
-      "depth": null
-    },
-    {
-      "ship": "一之瀬丸",
-      "date": "2026-12-19",
-      "platform": "web",
-      "text": "20-40 cm　0-8 杯",
-      "fish": "イカ",
-      "catch": "",
-      "source_url": "https://www.ichinosemaru.net/",
-      "point": null,
-      "depth": null
-    },
-    {
-      "ship": "一之瀬丸",
-      "date": "2026-12-19",
-      "platform": "web",
-      "text": "0.4-1.0 kg　0-2 枚",
-      "fish": "マダイ",
-      "catch": "",
-      "source_url": "https://www.ichinosemaru.net/",
-      "point": null,
-      "depth": null
-    },
-    {
-      "ship": "一之瀬丸",
-      "date": "2026-12-19",
-      "platform": "web",
-      "text": "17-27 cm　3-25 匹",
-      "fish": "アジ",
-      "catch": "",
-      "source_url": "https://www.ichinosemaru.net/",
       "point": null,
       "depth": null
     },
@@ -405,30 +493,8 @@
       "ship": "忠彦丸",
       "date": "2026-12-19",
       "platform": "web",
-      "text": "天秤タチウオ船。太刀魚が釣れました。 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す 神奈川県 横浜市 金沢漁港",
+      "text": "天秤タチウオ船。太刀魚が釣れました。 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す この条件では釣果がありませんでした 他の条件に変更してみてください",
       "fish": "タチウオ",
-      "catch": "",
-      "source_url": "https://www.chowari.jp/ship/00703/catch/",
-      "point": null,
-      "depth": null
-    },
-    {
-      "ship": "忠彦丸",
-      "date": "2026-12-19",
-      "platform": "web",
-      "text": "ライトアジ船。アジが釣れました。 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す 神奈川県 横浜市 金沢漁港",
-      "fish": "アジ",
-      "catch": "",
-      "source_url": "https://www.chowari.jp/ship/00703/catch/",
-      "point": null,
-      "depth": null
-    },
-    {
-      "ship": "忠彦丸",
-      "date": "2026-12-19",
-      "platform": "web",
-      "text": "カワハギ船。カワハギが釣れました。 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す この条件では釣果がありませんでした 他の条件に変更してみてください",
-      "fish": "カワハギ",
       "catch": "",
       "source_url": "https://www.chowari.jp/ship/00703/catch/",
       "point": null,
@@ -735,9 +801,9 @@
       "ship": "深川吉野屋",
       "date": "2026-12-18",
       "platform": "web",
-      "text": "サワラはバラシ目立つ・・ 天気　くもり　水温１４.０℃　うす濁り 大きさ　７５～１０５㎝ 竿頭　船橋市　高橋 太さん　他、 今日も湾奥の浅場からスタート。朝イチは反応も乏しく捜索しながら航行。すぐに細切れながら反応を確認でき、ポツリとＨＩＴしてくれましたが、群れの移動が速く苦戦気味。潮が緩んでくるとしっかりとした反応が出始め、じっくりと乗っていられましたが、アタリっぷりはかなりのテクニカルモード・・。手慣れた皆さんもチップするだけのやる気のないタチウオに手を焼いていました。 湾奥の浅場はジグ６０～８０グラム使用いたします！",
-      "fish": "タチウオ",
-      "catch": "０〜１２",
+      "text": "タチウオは活性高めに！ 2026/12/23 16:00 タチウオは徐々にアタリが増えていき！ 2026/12/19 15:29 タチウオは湾奥の極太そろい！ 2026/12/18 15:20",
+      "fish": "アジ",
+      "catch": "",
       "source_url": "https://www.team-yoshinoya.com/tsuri/diary/",
       "point": null,
       "depth": null
@@ -837,39 +903,6 @@
       "depth": null
     },
     {
-      "ship": "吉久（浦安）",
-      "date": "2026-12-17",
-      "platform": "web",
-      "text": "今日はタチウオ船はお休みでした。 明日は出船しますのでご予約お待ちしております！",
-      "fish": "タチウオ",
-      "catch": "",
-      "source_url": "https://www.yoshikyu.com/",
-      "point": null,
-      "depth": null
-    },
-    {
-      "ship": "吉久（浦安）",
-      "date": "2026-12-17",
-      "platform": "web",
-      "text": "ありがとうございます！ 今日も朝から餌の反応は広範囲にありましたがなかなか当たりが出ず、、、 海面バラシもありましたが船には入りませんでした、、、 ２３日（水）までで今季は終了予定になります。。 明日も出船しますのでご予約お待ちしております！　　まだ予約余裕ございますのでお越しになれる方はこれからのご予約お待ちしております！ ぎょさんホームページの新システムからのご予約お待ちしてます。",
-      "fish": "サワラ",
-      "catch": "",
-      "source_url": "https://www.yoshikyu.com/",
-      "point": null,
-      "depth": null
-    },
-    {
-      "ship": "吉久（浦安）",
-      "date": "2026-12-17",
-      "platform": "web",
-      "text": "今日は出船できました。 暴風雨で極寒のなか頑張っていただき、皆さんゲットできました！ 朝から小トラメインにポツリポツリと釣れてポンポコリンと連発シーンもありました！ ほとんどの方が複数匹ゲットできました。 次回は２０日（日）です。 ２４日（木）からは毎日出船予定です。。",
-      "fish": "トラフグ",
-      "catch": "",
-      "source_url": "https://www.yoshikyu.com/",
-      "point": null,
-      "depth": null
-    },
-    {
       "ship": "林遊船",
       "date": "2026-12-17",
       "platform": "web",
@@ -921,17 +954,6 @@
       "fish": "タチウオ",
       "catch": "",
       "source_url": "https://www.nakayamamaru.com/category/Choka/",
-      "point": null,
-      "depth": null
-    },
-    {
-      "ship": "深川吉野屋",
-      "date": "2026-12-16",
-      "platform": "web",
-      "text": "タチウオは徐々にアタリが増えていき！ 2026/12/19 15:29 タチウオは湾奥の極太そろい！ 2026/12/18 15:20 サワラはバラシ目立つ・・ 2026/12/16 16:40",
-      "fish": "アジ",
-      "catch": "",
-      "source_url": "https://www.team-yoshinoya.com/tsuri/diary/",
       "point": null,
       "depth": null
     },
