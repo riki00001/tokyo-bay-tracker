@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31 21:53 JST",
-  "cutoff": "2026-12-24",
-  "count": 93,
+  "updated_at": "2027-01-01 10:45 JST",
+  "cutoff": "2026-12-25",
+  "count": 91,
   "errors": [],
   "comments": [
     {
@@ -23,6 +23,28 @@
       "fish": "サバ",
       "catch": "",
       "source_url": "https://www.tadahikomaru.jp/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "忠彦丸",
+      "date": "2027-01-01",
+      "platform": "web",
+      "text": "あけましておめでとうございます 旧年中は忠彦丸をご愛顧いただき、誠にありがとうございました。 皆様にとって笑顔あふれる、素晴らしい一年になりますように✨ 今年も安全第一で、皆様に楽しい釣りの時間をお過ごしいただけるよう、スタッフ一同頑張ってまいります！ うメェー魚をたくさん釣りまショーン 本年もどうぞよろしくお願いいたします。",
+      "fish": "不明",
+      "catch": "",
+      "source_url": "https://www.tadahikomaru.jp/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "つり幸（川崎）",
+      "date": "2027-01-01",
+      "platform": "web",
+      "text": "明けましておめでとう御座います 明けましておめでとう御座います 新年は2日より出船を開始しますので皆様の初釣りをスタッフ一同お待ちしています",
+      "fish": "不明",
+      "catch": "",
+      "source_url": "https://www.tsurikou.com/",
       "point": null,
       "depth": null
     },
@@ -97,6 +119,28 @@
           139.672
         ]
       },
+      "depth": null
+    },
+    {
+      "ship": "釣り船鶴",
+      "date": "2026-12-31",
+      "platform": "web",
+      "text": "今年最後の出船出来ました ありがとうございます、来年もよろしくお願いいたします。 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す 東京都 大田区 海老取川",
+      "fish": "マゴチ",
+      "catch": "0〜5",
+      "source_url": "https://www.chowari.jp/ship/01678/catch/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "釣り船鶴",
+      "date": "2026-12-31",
+      "platform": "web",
+      "text": "0～5匹（35～59cm）、 釣り船鶴でよく釣れるのはどんな魚ですか？",
+      "fish": "マダコ",
+      "catch": "0〜5",
+      "source_url": "https://www.chowari.jp/ship/01678/catch/",
+      "point": null,
       "depth": null
     },
     {
@@ -670,17 +714,6 @@
       "depth": null
     },
     {
-      "ship": "忠彦丸",
-      "date": "2026-12-28",
-      "platform": "web",
-      "text": "ご乗船ありがとうございました！",
-      "fish": "不明",
-      "catch": "",
-      "source_url": "https://www.tadahikomaru.jp/",
-      "point": null,
-      "depth": null
-    },
-    {
       "ship": "弁天屋",
       "date": "2026-12-28",
       "platform": "web",
@@ -742,17 +775,6 @@
       "text": "午前シロギス釣果 第5さくら丸 火曜日はシロギスお休みです",
       "fish": "シロギス",
       "catch": "13〜68",
-      "source_url": "https://www.tsurikou.com/",
-      "point": null,
-      "depth": null
-    },
-    {
-      "ship": "つり幸（川崎）",
-      "date": "2026-12-28",
-      "platform": "web",
-      "text": "午前アジ 第六さくら丸 午前アジ 第二十一さくら丸",
-      "fish": "アジ",
-      "catch": "",
       "source_url": "https://www.tsurikou.com/",
       "point": null,
       "depth": null
@@ -968,17 +990,6 @@
       "depth": null
     },
     {
-      "ship": "釣り船鶴",
-      "date": "2026-12-27",
-      "platform": "web",
-      "text": "0～9匹（35～54cm）、 釣り船鶴でよく釣れるのはどんな魚ですか？",
-      "fish": "マダコ",
-      "catch": "0〜9",
-      "source_url": "https://www.chowari.jp/ship/01678/catch/",
-      "point": null,
-      "depth": null
-    },
-    {
       "ship": "林遊船",
       "date": "2026-12-27",
       "platform": "web",
@@ -1075,51 +1086,6 @@
       "fish": "アジ",
       "catch": "0〜2",
       "source_url": "https://www.chowari.jp/ship/00880/catch/",
-      "point": null,
-      "depth": null
-    },
-    {
-      "ship": "中山丸",
-      "date": "2026-12-24",
-      "platform": "web",
-      "text": "60-108 cm　2-15 本 ★明日は荒天予報で出船中止です！26日（土）はタチウオ船に確定！年末年始2隻、3隻と準備ございますので皆様のご予約をお待ちしています。 今日も港前からの探索、間も無く広域に細切れながら反応は転々と確認スタートも浅場海域では珍しく二枚潮・・・ そんなせいもあってか？中々アタリすら出ない状況でして、いきなり悶絶タイム。 その後も何度か別群れトライも同様でいつもと違ってちょっとマズい状況でしたので一旦、今冬初の猿島沖へと南下。 こちらも魚影だけはシッカリ確認、船内ポツポツと釣れるには釣れますが天秤道具では良型の混じりイマイチで運が良いお客様は何本かナイスサイズゲット",
-      "fish": "タチウオ",
-      "catch": "",
-      "source_url": "https://www.nakayamamaru.com/category/Choka/",
-      "point": {
-        "name": "猿島沖",
-        "latlng": [
-          35.316,
-          139.785
-        ]
-      },
-      "depth": null
-    },
-    {
-      "ship": "中山丸",
-      "date": "2026-12-24",
-      "platform": "web",
-      "text": "18-28 cm　30-72 匹 近場～本牧方面にて72、58、35、30匹と好結果でした！ 明日は荒天中止ですので今シーズンのショートLTアジ船は本日にて一旦終了、2月頃から再開の予定です・・・ 潮色と流れ：澄み ゆるい 風向きと強さ：北東 弱い→南 -",
-      "fish": "アジ",
-      "catch": "",
-      "source_url": "https://www.nakayamamaru.com/category/Choka/",
-      "point": {
-        "name": "本牧",
-        "latlng": [
-          35.408,
-          139.672
-        ]
-      },
-      "depth": null
-    },
-    {
-      "ship": "吉野屋（浦安）",
-      "date": "2026-12-24",
-      "platform": "web",
-      "text": "2026年12月の情報 ・フグ船…25日よりトラフグ船へ変わります。 ・アジ船、ルアー船(サワラ等)、トラフグ船、マダコ船…6時30分出船。 ・フグ船、カワハギ船、LTアジ船、タチウオ船、カサゴ船…7時出船。 ・シロギス船…7時30分出船。 ・リレー船(シロギス・アナゴ)…午後1時出船。",
-      "fish": "シーバス",
-      "catch": "0〜4",
-      "source_url": "https://www.fishing-v.jp/choka/choka_detail.php?s=146&pageID=1",
       "point": null,
       "depth": null
     }
