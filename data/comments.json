@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01 10:45 JST",
+  "updated_at": "2027-01-01 22:25 JST",
   "cutoff": "2026-12-25",
-  "count": 91,
+  "count": 92,
   "errors": [],
   "comments": [
     {
@@ -45,6 +45,17 @@
       "fish": "不明",
       "catch": "",
       "source_url": "https://www.tsurikou.com/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "吉久（浦安）",
+      "date": "2027-01-01",
+      "platform": "web",
+      "text": "新年あけましておめでとうございます。 本年も宜しくお願い致します。",
+      "fish": "不明",
+      "catch": "",
+      "source_url": "https://www.yoshikyu.com/",
       "point": null,
       "depth": null
     },
@@ -295,6 +306,28 @@
       "fish": "トラフグ",
       "catch": "",
       "source_url": "https://www.yoshikyu.com/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "岩田屋（浦安）",
+      "date": "2026-12-30",
+      "platform": "web",
+      "text": "カワハギへ出船しました。 とても厳しいシーズンとなりました。 本日も状況は変わりませんが 少しずつ釣果を伸ばした方 多かったです。型揃いでしたねﾔｯﾀｰ♪ よろしくお願いいたします渡邊さんご夫婦(今日も良い笑顔♪)",
+      "fish": "カワハギ",
+      "catch": "",
+      "source_url": "https://www.chowari.jp/ship/00847/catch/",
+      "point": null,
+      "depth": null
+    },
+    {
+      "ship": "岩田屋（浦安）",
+      "date": "2026-12-30",
+      "platform": "web",
+      "text": "船宿 岩田屋 本店でよく釣れるのはどんな魚ですか？",
+      "fish": "タチウオ",
+      "catch": "",
+      "source_url": "https://www.chowari.jp/ship/00847/catch/",
       "point": null,
       "depth": null
     },
@@ -824,17 +857,6 @@
       "depth": null
     },
     {
-      "ship": "岩田屋（浦安）",
-      "date": "2026-12-28",
-      "platform": "web",
-      "text": "船宿 岩田屋 本店でよく釣れるのはどんな魚ですか？",
-      "fish": "タチウオ",
-      "catch": "",
-      "source_url": "https://www.chowari.jp/ship/00847/catch/",
-      "point": null,
-      "depth": null
-    },
-    {
       "ship": "えさ政（羽田）",
       "date": "2026-12-28",
       "platform": "web",
@@ -1043,17 +1065,6 @@
           139.698
         ]
       },
-      "depth": null
-    },
-    {
-      "ship": "吉久（浦安）",
-      "date": "2026-12-26",
-      "platform": "web",
-      "text": "今日も朝一は湾奥ポイントから開始”” 反応はちょこちょこ見れましたがテクニカルで型見る程度。。 すぐに反応見れてポンポンポンっと釣れました。。 その後も反応は広範囲に見れてアタリも多く出てました、、 北東風強くで海悪かったですが皆さんコンスタントに、、 ２番手２６本！　　続いて２２，２０本。",
-      "fish": "タチウオ",
-      "catch": "７〜１８",
-      "source_url": "https://www.yoshikyu.com/",
-      "point": null,
       "depth": null
     },
     {
