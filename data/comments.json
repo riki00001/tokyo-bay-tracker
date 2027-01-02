@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01 22:25 JST",
-  "cutoff": "2026-12-25",
-  "count": 92,
+  "updated_at": "2027-01-02 10:47 JST",
+  "cutoff": "2026-12-26",
+  "count": 91,
   "errors": [],
   "comments": [
     {
@@ -1083,17 +1083,6 @@
       "date": "2026-12-26",
       "platform": "web",
       "text": "【午前シーバス】乗合船 【午後シーバス】乗合船 午前ボート船（AM7:00出船） シーバス船（キャスティング・ジギング） クロダイ船（チニング） 午後ボート船（PM12:30出船）",
-      "fish": "アジ",
-      "catch": "0〜2",
-      "source_url": "https://www.chowari.jp/ship/00880/catch/",
-      "point": null,
-      "depth": null
-    },
-    {
-      "ship": "林遊船",
-      "date": "2026-12-25",
-      "platform": "web",
-      "text": "【午前シーバス】チャーター船 午前ボート船（AM7:00出船） シーバス船（キャスティング・ジギング） クロダイ船（チニング） 午後ボート船（PM12:30出船） シーバス船（キャスティング・ジギング）",
       "fish": "アジ",
       "catch": "0〜2",
       "source_url": "https://www.chowari.jp/ship/00880/catch/",
